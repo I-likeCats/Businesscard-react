@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #23252C;
+}
+
+
+main {
+    width: 317px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #1A1B21;
+    
+    border-radius: 30px;
+    margin-top: 1rem;
+    
+    overflow: hidden;
+}
+
+.main__text {
+    padding: 35px;    
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+/* info */
+.info__text {
+    display: flex;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info__img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    overflow: hidden;
+    object-position: 0 -20px;
+}
+
+.info__text__name {
+    color: #FFFFFF;
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.info__text__jobtitle {
+    color: #F3BF99;
+    margin: 5px 0 0 0;
+    font-size: 0.8rem;
+}
+
+.info__text__link{
+    color: #F5F5F5;
+    text-decoration: none;
+    margin-top: 5px;
+    font-size: 0.64rem;
+    line-height: 150%;
+}
+
+.info__text__link:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.info__text__wrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.info__text__wrapper > a {
+    text-decoration: none;
+}
+
+.info__text__emailbutton, .info__text_Linkedinbutton {
+    height: 34px;
+    width: 115px;
+    border-radius: 10px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info__text__emailbutton:hover, .info__text_Linkedinbutton:hover {
+    cursor: pointer;
+
+}
+
+.info__text__emailbutton {
+    background-color: white;
+    color: #1E1F26;
+    border: solid gray 1px;
+}
+
+.info__text_Linkedinbutton {
+    color: #FFFFFF;
+    background-color: #5093E2;
+    border: none;
+}
+
+.info__text_emailbutton__img, .info__text_Linkedinbutton__img {
+    width: 16px;
+    height: 16px;
+}
+
+.info__text_emailbutton__img {
+    fill: #1E1F26;
+}
+
+.info__text_Linkedinbutton__img {
+    fill: #FFFFFF;
+}
+
+/* About */
+.about__title, .interests__title {
+    font-size: 1.7rem;
+    color: #F5F5F5;
+    margin-bottom: 0;
+}
+
+.about__p, .interests__p {
+    margin-top: 0;
+    color: #DCDCDC;
+    line-height: 150%;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #161619;
+}
+
+.footer > a {
+    margin: 10px;
+}
